@@ -13,6 +13,22 @@
       ],
       "tags": [],
       "uuid": "d02449e5-a1f4-4823-ab26-9f1a42f1d5f9"
+    },
+    {
+      "start_time": 3,
+      "end_time": 5,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "testing"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "f373f19f-6ee4-4cca-8be3-dae0081b0f4c"
     }
   ]
 }
