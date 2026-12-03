@@ -21,7 +21,10 @@
   "created_at": "2026-11-13T19:46:02.318Z",
   "created_by": "tanyaclement",
   "label": "Media File 1 of 3 - Circle Jam and Cave Canem Reunion Reading, 2004 September 25, Tape 1 [UA0017-DVCAM-0059].mp4",
-  "updated_at": "2026-11-13T19:46:02.318Z",
+  "updated_at": "2026-12-03T19:59:43.547Z",
   "updated_by": "tanyaclement",
-  "rights_statement": ""
+  "rights_statement": "",
+  "av_file_order": [
+    "3716828b-1a8c-4189-830f-1684107ccc06"
+  ]
 }
