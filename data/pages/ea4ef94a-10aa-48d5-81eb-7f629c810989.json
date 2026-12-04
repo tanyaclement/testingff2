@@ -1,0 +1,89 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "uuid": "82b5cb75-88e8-4a53-b500-a507eb134d86",
+      "includes": [
+        "media",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "uuid": "cce4179a-641d-4b69-91ec-abc09b56b8b5",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "uuid": "cce4179a-641d-4b69-91ec-abc09b56b8b5",
+      "includes": [
+        "media",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "title": "testig page",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "testig-page",
+  "created_at": "2026-12-04T02:22:15.646Z",
+  "created_by": "tanyaclement",
+  "updated_at": "2026-12-04T02:22:15.646Z",
+  "updated_by": "tanyaclement"
+}
